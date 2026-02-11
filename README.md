@@ -3,7 +3,7 @@
 **Course:** Reinforcement Learning Fundamentals  
 **Student Name:** Saumya  
 **Roll Number:** U20230016  
-**Date:** February 2026  
+**Date:** 12 February 2026  
 
 ---
 
